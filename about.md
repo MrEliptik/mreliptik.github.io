@@ -13,13 +13,39 @@ layout: page
 <h2>Work with me</h2>
 <p>If you need help with gamedev and Godot, I offer game reviews, freelance and consulting calls. <a href="https://mreliptik.dev/work-with-me">Learn more about it here</a></p>
 
+<h2>Checkout my courses</h2>
+<p>I make courses about gamedev to help others. <a href="https://mreliptik.dev/courses">Checkout my courses</a></p>
+
 <h2>Support my work</h2>
 <p>You can now support my work through <a href="https://patreon.com/MrEliptik">Patreon</a> and get early access to videos, source code for the games I create, voting power, etc... But if you want one time donation, head over to <a href="https://ko-fi.com/mreliptik">Ko-fi</a></p>
 
 <div style="width: 100%; display: flex;">
     <div style="width: 50%; display: flex; justify-content: center;">
-        <a href="https://www.patreon.com/bePatron?u=89061947" data-patreon-widget-type="become-patron-button">Become a member!</a>
-        <script async src="https://c6.patreon.com/becomePatronButton.bundle.js"></script>
+        <a
+            href="https://www.patreon.com/bePatron?u=89061947"
+            target="_blank"
+            rel="noopener noreferrer"
+            style="
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                padding: 12px 20px;
+                background-color: #000000;
+                color: white;
+                border-radius: 6px;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: 14px;
+            "
+        >
+            <img
+                src="https://cdn.simpleicons.org/patreon/ffffff"
+                alt=""
+                style="width: 18px; height: 18px; display: block;"
+            />
+            Become a member!
+        </a>
     </div>
 
     <div style="width: 50%; display: flex; justify-content: center;">
@@ -33,7 +59,7 @@ layout: page
 
 <h2>Projects</h2>
 
-See my [games and course here](https://mreliptik.dev/projects/).
+See all my [games here](https://mreliptik.dev/projects/).
 
 <h2>Cool stuff</h2>
 
