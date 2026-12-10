@@ -3,351 +3,192 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Godot Juice Course | MrEliptik</title>
-
-    <style>
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      body {
-        font-family:
-          Inter,
-          system-ui,
-          -apple-system,
-          sans-serif;
-        background: #101116;
-        color: #f4f4f6;
-        line-height: 1.6;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 40px 20px;
-      }
-
-      .course-nav {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        width: 100%;
-        max-width: 760px;
-        margin-bottom: 35px;
-      }
-
-      .course-nav a {
-        font-size: 0.9rem;
-        text-decoration: none;
-        transition: color 0.2s ease;
-      }
-
-      .back-link {
-        color: #a5a6b0;
-      }
-
-      .back-link:hover {
-        color: #ffffff;
-      }
-
-      .website-link {
-        color: #fa5c5c;
-        font-weight: 600;
-      }
-
-      .website-link:hover {
-        color: #ff8585;
-      }
-
-      @media (max-width: 620px) {
-        .course-nav {
-          padding: 20px 20px 0;
-          margin-bottom: 30px;
-        }
-      }
-
-      .container {
-        width: 100%;
-        max-width: 760px;
-      }
-
-      .brand {
-        font-size: 0.9rem;
-        color: #999ba8;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        margin-bottom: 50px;
-      }
-
-      .hero {
-        margin-bottom: 32px;
-      }
-
-      h1 {
-        font-size: clamp(2.4rem, 6vw, 3.8rem);
-        line-height: 1.1;
-        letter-spacing: -0.04em;
-        margin-bottom: 20px;
-      }
-
-      .subtitle {
-        font-size: 1.15rem;
-        color: #b4b5c0;
-        max-width: 600px;
-      }
-
-      .preview {
-        width: 100%;
-        aspect-ratio: 16 / 9;
-        background: #22242e;
-        border-radius: 16px;
-        overflow: hidden;
-        margin: 35px 0;
-      }
-
-      .preview img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      h2 {
-        font-size: 1.65rem;
-        letter-spacing: -0.02em;
-        margin-bottom: 16px;
-      }
-
-      .description {
-        color: #b4b5c0;
-        margin-bottom: 24px;
-      }
-
-      .features {
-        list-style: none;
-        margin-bottom: 35px;
-      }
-
-      .features li {
-        padding: 7px 0;
-        color: #dedee5;
-      }
-
-      .features li::before {
-        content: "✓";
-        color: #a78bfa;
-        font-weight: bold;
-        margin-right: 12px;
-      }
-
-      .purchase-box {
-        background: #1c1e27;
-        border: 1px solid #30323e;
-        border-radius: 16px;
-        padding: 32px;
-        text-align: center;
-      }
-
-      .price {
-        font-size: 2.8rem;
-        font-weight: 750;
-        letter-spacing: -0.04em;
-        margin-bottom: 20px;
-      }
-
-      .primary-button {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 9px;
-        background: #fa5c5c;
-        color: white;
-        text-decoration: none;
-        text-align: center;
-        padding: 13px 18px;
-        border-radius: 9px;
-        font-size: 1rem;
-        font-weight: 700;
-        transition: background 0.2s;
-      }
-
-      .primary-button:hover {
-        background: #ff7474;
-      }
-
-      .primary-button img {
-        width: 20px;
-        height: 20px;
-        object-fit: contain;
-      }
-
-      .purchase-note {
-        color: #9294a1;
-        font-size: 0.85rem;
-        margin-top: 12px;
-      }
-
-      .alternatives {
-        text-align: center;
-        margin-top: 25px;
-        color: #9294a1;
-        font-size: 0.9rem;
-      }
-
-      .store-links {
-        display: flex;
-        justify-content: center;
-        gap: 16px;
-        flex-wrap: wrap;
-        margin-top: 7px;
-      }
-
-      .store-links a {
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
-        color: #c4c5ce;
-        text-decoration: none;
-        font-weight: 600;
-        transition: color 0.2s;
-      }
-
-      .store-links a:hover {
-        color: white;
-      }
-
-      .store-links img {
-        width: 17px;
-        height: 17px;
-        object-fit: contain;
-        opacity: 0.85;
-      }
-
-      footer {
-        text-align: center;
-        margin-top: 60px;
-        color: #666875;
-        font-size: 0.85rem;
-      }
-
-      @media (max-width: 500px) {
-        body {
-          padding: 35px 18px;
-        }
-
-        .brand {
-          margin-bottom: 35px;
-        }
-
-        .purchase-box {
-          padding: 24px 18px;
-        }
-
-        .store-links {
-          gap: 18px;
-        }
-      }
-    </style>
+    <!-- EDIT: title + description -->
+    <title>Learn how to make juicy games with Godot 4 | MrEliptik</title>
+    <meta name="description" content="One sentence describing the course." />
+    <link rel="stylesheet" href="../style.css" />
   </head>
 
   <body>
-    <nav class="course-nav">
-      <a href="/courses" class="back-link">← All courses</a>
-      <a href="/" class="website-link">MrEliptik ↗</a>
-    </nav>
-
     <main class="container">
-      <!--<div class="brand">MrEliptik</div> -->
+      <nav class="site-nav" aria-label="Main">
+        <a href="../index.html" class="site-logo">MrEliptik</a>
+        <ul class="nav-links">
+          <li><a href="../courses.html" aria-current="page">Courses</a></li>
+          <li><a href="../games.html">Games</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
 
-      <header class="hero">
+      <a class="back-link" href="../courses.html">← All courses</a>
+
+      <!-- EDIT: title, pitch and tags -->
+      <header class="page-header">
         <h1>Learn how to make juicy games with Godot 4</h1>
         <p class="subtitle">
           A course focused on making everything juicy in a game using a breakout clone as a base game.
         </p>
+        <ul class="tags">
+          <li>Godot 4</li>
+          <li>Beginner friendly</li>
+          <li>5 hours of video</li>
+        </ul>
       </header>
 
-      <div class="preview">
-        <img
-          src="images/juice_course_720.jpg"
-          alt="Godot Juice course preview"
-        />
-      </div>
+      <div class="course-layout">
+        <!-- BUY CARD (sticky on desktop, shown first on mobile) -->
+        <aside class="buy-card">
+          <div class="price">39.99€</div>
 
-      <section>
-        <h2>Transform a boring game into a juicy one ✨</h2>
+          <a
+            class="primary-button"
+            href="https://www.udemy.com/course/learn-how-to-make-a-game-juicy-in-godot-4/?referralCode=1652C74B848551E05DAE"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buy on
+            <img src="https://cdn.simpleicons.org/udemy/15131a" alt="" />
+            Udemy
+          </a>
 
-        <p class="description">
-          A practical course designed to help you understand game juice and how to implement it in your own games using Godot 4.
-        </p>
+          <p class="purchase-note">Instant access · One-time purchase</p>
 
-        <ul class="features">
-          <li>Learn with a real practical Godot game</li>
-          <li>Theory and practice</li>
-          <li>Animations, tween, particles and more</li>
-          <li>Project files & code included</li>
-        </ul>
-      </section>
+          <!--
+          COMING SOON VERSION: delete the price, button and note above, and use:
 
-      <section class="purchase-box">
-        <div class="price">€39.99</div>
+          <div class="course-coming-soon">Coming Soon 👀</div>
+          <a class="primary-button btn-kofi" href="NOTIF_URL">Get notified</a>
+          -->
 
-        <a
-          class="primary-button"
-          href="https://www.udemy.com/course/learn-how-to-make-a-game-juicy-in-godot-4/?referralCode=1652C74B848551E05DAE"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Buy on
-          <img src="https://cdn.simpleicons.org/udemy/ffffff" alt="" />
-          Udemy
-        </a>
+          <h2 class="buy-card-title">This course includes</h2>
+          <ul class="features">
+            <li>A base game to work with</li>
+            <li>5 hours of video separated into clear chapters</li>
+            <li>Project files & code for the base and juiced up game</li>
+          </ul>
 
-        <p class="purchase-note">Instant access · One-time purchase</p>
+          <div class="alternatives">
+            <p>Also available on</p>
 
-        <div class="alternatives">
-          <p>Other purchase options</p>
+            <nav class="store-links" aria-label="Other stores">
+              <a href="https://mreliptik.itch.io/learn-how-to-make-juicy-games-with-godot-4" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/itchdotio" alt="" />
+                Itch.io
+              </a>
+              <a href="https://mreliptik.gumroad.com/l/godot4-juice" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/gumroad" alt="" />
+                Gumroad
+              </a>
+              <a href="https://ko-fi.com/s/d0270ccd9e" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/kofi" alt="" />
+                Ko-fi
+              </a>
+              <a href="https://www.patreon.com/MrEliptik/shop/learn-how-to-make-juicy-games-with-godot-13958" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/patreon" alt="" />
+                Patreon
+              </a>
+            </nav>
+          </div>
+        </aside>
 
-          <nav class="store-links">
-            <a
-              href="https://mreliptik.itch.io/learn-how-to-make-juicy-games-with-godot-4"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src="https://cdn.simpleicons.org/itchdotio" alt="" />
-              Itch.io
-            </a>
+        <div class="course-main">
+          <!-- PREVIEW: image, or swap for a YouTube embed (see comment) -->
+           
+          <div class="course-preview">
+            <!--
+            <img
+              src="https://placehold.co/1200x675/ffc900/15131a?text=Course+preview"
+              alt="Course preview"
+            />
+             -->
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/-XorBNPiHC0"
+              title="Course trailer"
+              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+           
+          </div>
 
-            <a
-              href="https://mreliptik.gumroad.com/l/godot4-juice"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src="https://cdn.simpleicons.org/gumroad" alt="" />
-              Gumroad
-            </a>
+          <section class="course-section">
+            <h2 class="section-title">What you'll learn</h2>
+            <ul class="features learn-list">
+              <li>Animations</li>
+              <li>Lerp (linear interpolation)</li>
+              <li>Tween</li>
+              <li>Damped oscillator</li>
+              <li>Trails</li>
+              <li>Particles</li>
+              <li>Camera shake & movement</li>
+              <li>Shaders</li>
+              <li>Sound effects</li>
+            </ul>
+          </section>
 
-            <a
-              href="https://ko-fi.com/s/d0270ccd9e"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src="https://cdn.simpleicons.org/kofi" alt="" />
-              Ko-fi
-            </a>
+          <!-- COURSE CONTENT
+          <section class="course-section">
+            <h2 class="section-title">Course content</h2>
+            <div class="accordion">
+              <details open>
+                <summary>
+                  <span>1. Introduction</span>
+                  <span class="accordion-meta">3 lessons · 12 min</span>
+                </summary>
+                <div class="accordion-body">
+                  <ul class="lesson-list">
+                    <li><span>Welcome</span><span>2:30</span></li>
+                    <li><span>Project overview</span><span>5:10</span></li>
+                    <li><span>Setting up the project</span><span>4:20</span></li>
+                  </ul>
+                </div>
+              </details>
 
-            <a
-              href="https://www.patreon.com/MrEliptik/shop/learn-how-to-make-juicy-games-with-godot-13958"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src="https://cdn.simpleicons.org/patreon" alt="" />
-              Patreon
-            </a>
-          </nav>
+              <details>
+                <summary>
+                  <span>2. Section title</span>
+                  <span class="accordion-meta">4 lessons · 25 min</span>
+                </summary>
+                <div class="accordion-body">
+                  <ul class="lesson-list">
+                    <li><span>Lesson title</span><span>6:00</span></li>
+                    <li><span>Lesson title</span><span>7:15</span></li>
+                    <li><span>Lesson title</span><span>5:40</span></li>
+                    <li><span>Lesson title</span><span>6:05</span></li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </section>
+          -->
+
+          <section class="course-section">
+            <h2 class="section-title">Requirements</h2>
+            <ul class="plain-list">
+              <li>Basic knowledge of Godot (nodes, scenes, scripts)</li>
+              <li>Godot 4.x installed</li>
+            </ul>
+          </section>
+
+          <section class="course-section">
+            <h2 class="section-title">Questions</h2>
+            <div class="accordion">
+              <details>
+                <summary><span>Which Godot version do I need?</span></summary>
+                <div class="accordion-body">Godot 4.x. The course was made with Godot 4 so you can use any Godot 4 version.</div>
+              </details>
+              <details>
+                <summary><span>Do I get the project files?</span></summary>
+                <div class="accordion-body">Yes, all project files and code are included with the course. If you purchase on Kofi, Patreon, Gumroad or Itch, you also get the videos as there is no hosting.</div>
+              </details>
+              <details>
+                <summary><span>Can I get a refund?</span></summary>
+                <div class="accordion-body">Refunds depend on the platform where you purchased the course. Please check the terms and conditions of your purchase.</div>
+              </details>
+            </div>
+          </section>
         </div>
-      </section>
+      </div>
 
       <footer>© 2026 MrEliptik</footer>
     </main>

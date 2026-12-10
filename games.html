@@ -1,28 +1,324 @@
----
-layout: page
-title: Games
----
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games | MrEliptik</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html" class="site-logo">MrEliptik</a>
+        <ul class="nav-links">
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="games.html" aria-current="page">Games</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
 
-<section class="projects-section">
-  <h2>Games</h2>
+      <header class="page-header">
+        <h1>Games</h1>
+        <p class="subtitle">
+          I make games on
+          <a
+            class="text-link"
+            href="https://store.steampowered.com/developer/mreliptik"
+            >Steam
+          </a>
+          and
+          <a
+            class="text-link"
+            href="https://mreliptik.itch.io/"
+            >Itch.io</a
+          >.
+        </p>
+      </header>
 
-  <div class="projects-grid">
-    {% for post in site.posts %}
-      {% if post.projects and post.project_type == "game" %}
-        {% include project-card.html post=post %}
-      {% endif %}
-    {% endfor %}
-  </div>
-</section>
+      <section class="course-grid">
+        <article class="course-card">
+          <a href="#" class="course-link">
+            <div class="course-image">
+              <img
+                src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5197590/6efc9101b29460fc2d1b12f659d91ebc764153a1/capsule_616x353_2x.jpg"
+                alt="Miner Issue capsule"
+              />
+            </div>
+            <div class="course-info">
+              <h2 class="course-title">Miner Issue</h2>
+              <p class="course-description">
+                Miner issue is a short active 3D first person incremental where
+                you mine asteroid with your feet because your Boss told you to.
+              </p>
+            </div>
+          </a>
+          <div class="course-content">
+            <ul class="tags">
+              <li>2027</li>
+            </ul>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="https://store.steampowered.com/app/5197590/Miner_Issue/?utm_source=website"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Wishlist on
+                <img src="https://cdn.simpleicons.org/steam/15131a" alt="" />
+                Steam
+              </a>
+              <div class="alternatives">
+                <nav
+                  class="store-links"
+                  aria-label="Other stores for Miner Issue"
+                >
+                  <a
+                    href="https://mreliptik.dev/minerissue-presskit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🗞️ Presskit
+                  </a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </article>
 
-<section class="projects-section">
-  <h2>Products & Courses</h2>
+        <article class="course-card">
+          <a href="games.html" class="course-link">
+            <div class="course-image">
+              <img
+                src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4054050/d94bfaac523199e62b5ef7a76596496a34d13bd3/capsule_616x353_2x.jpg"
+                alt="O.B.O.L capsule"
+              />
+            </div>
+            <div class="course-info">
+              <h2 class="course-title">O.B.O.L</h2>
+              <p class="course-description">
+                Gamble your life on a coin flip against a mysterious old man
+                sent by the CORPORATE to decide whether you keep your job.
+                Trapped in a claustrophobic collapsing metal coffin deep under
+                the ocean, you'll slowly lose your sanity in this eldritch,
+                Lovecraftian horror.
+              </p>
+            </div>
+          </a>
+          <div class="course-content">
+            <ul class="tags">
+              <li>September 2026</li>
+            </ul>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="https://store.steampowered.com/app/4054050/OBOL?utm_source=website"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get on
+                <img src="https://cdn.simpleicons.org/steam/15131a" alt="" />
+                Steam
+              </a>
+              <div class="alternatives">
+                <nav class="store-links" aria-label="Other stores for O.B.O.L">
+                  <a
+                    href="https://mreliptik.itch.io/obol"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img src="https://cdn.simpleicons.org/itchdotio" alt="" />
+                    Itch.io
+                  </a>
+                  <a
+                    href="https://mreliptik.dev/obol-presskit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🗞️ Presskit
+                  </a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </article>
 
-  <div class="projects-grid">
-    {% for post in site.posts %}
-      {% if post.projects and post.project_type == "product" %}
-        {% include project-card.html post=post %}
-      {% endif %}
-    {% endfor %}
-  </div>
-</section>
+        <article class="course-card">
+          <a href="games.html" class="course-link">
+            <div class="course-image">
+              <img
+                src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4053960/904bd4267caf1be11fa5bc4f2f087a54bcb245d3/capsule_616x353_2x.jpg"
+                alt="Lexispell capsule"
+              />
+            </div>
+            <div class="course-info">
+              <h2 class="course-title">Lexispell</h2>
+              <p class="course-description">
+                Strategy meets physics, in this roguelike word game, where you
+                combine spelling with cool upgrades to score high. Spell, m€rge,
+                upgr@de, coz¥, combinati*ns, high$core,
+                hippopotomonstrosesquipedaliophobia!
+              </p>
+            </div>
+          </a>
+          <div class="course-content">
+            <ul class="tags">
+              <li>May 2026</li>
+            </ul>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="https://store.steampowered.com/app/4053960/Lexispell?utm_source=website"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get on
+                <img src="https://cdn.simpleicons.org/steam/15131a" alt="" />
+                Steam
+              </a>
+              <div class="alternatives">
+                <nav
+                  class="store-links"
+                  aria-label="Other stores for Lexispell"
+                >
+                  <a
+                    href="https://mreliptik.itch.io/lexispell"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img src="https://cdn.simpleicons.org/itchdotio" alt="" />
+                    Itch.io
+                  </a>
+                  <a
+                    href="https://mreliptik.dev/lexispell-presskit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🗞️ Presskit
+                  </a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <a href="games.html" class="course-link">
+            <div class="course-image">
+              <img
+                src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2977820/4771ba01ad30dabe3e0626a4fa0ee8a58d16cbbe/capsule_616x353_2x.jpg"
+                alt="Hyperslice capsule"
+              />
+            </div>
+            <div class="course-info">
+              <h2 class="course-title">Hyperslice</h2>
+              <p class="course-description">
+                Fast paced action arena roguelite where you defeat waves of
+                enemies, hazards and dangerous threats using only your dash as a
+                weapon. Don't get fooled, your dash is a powerful weapon.
+                Upgrade your ship and buy unique abilities to chose your own
+                playstyle and turn your ship into a killing machine.
+              </p>
+            </div>
+          </a>
+          <div class="course-content">
+            <ul class="tags">
+              <li>January 2026</li>
+            </ul>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="https://store.steampowered.com/app/2977820/Hyperslice?utm_source=website"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get on
+                <img src="https://cdn.simpleicons.org/steam/15131a" alt="" />
+                Steam
+              </a>
+              <div class="alternatives">
+                <nav
+                  class="store-links"
+                  aria-label="Other stores for Hyperslice"
+                >
+                  <a
+                    href="https://mreliptik.itch.io/hyperslice"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img src="https://cdn.simpleicons.org/itchdotio" alt="" />
+                    Itch.io
+                  </a>
+                  <a
+                    href="https://mreliptik.dev/hyperslice-presskit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🗞️ Presskit
+                  </a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="course-card">
+          <a href="games.html" class="course-link">
+            <div class="course-image">
+              <img
+                src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1729250/capsule_616x353.jpg"
+                alt="Dashpong capsule"
+              />
+            </div>
+            <div class="course-info">
+              <h2 class="course-title">Dashpong</h2>
+              <p class="course-description">
+                Dashpong is a high energy arcade local multiplayer game where
+                you dash all around the maps at full speed. Create paddles to
+                defend your goal and shoot the ball at your opponent to score.
+                Enjoy the game up to 4 players in local multiplayer.
+              </p>
+            </div>
+          </a>
+          <div class="course-content">
+            <ul class="tags">
+              <li>October 2022</li>
+            </ul>
+            <div class="card-actions">
+              <a
+                class="btn"
+                href="https://store.steampowered.com/app/1729250/Dashpong?utm_source=website"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get on
+                <img src="https://cdn.simpleicons.org/steam/15131a" alt="" />
+                Steam
+              </a>
+              <div class="alternatives">
+                <nav class="store-links" aria-label="Other stores for Dashpong">
+                  <a
+                    href="https://mreliptik.itch.io/dashpong"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <img src="https://cdn.simpleicons.org/itchdotio" alt="" />
+                    Itch.io
+                  </a>
+                  <a
+                    href="https://mreliptik.dev/dashpong-presskit"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    🗞️ Presskit
+                  </a>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <footer>© 2026 MrEliptik</footer>
+    </main>
+  </body>
+</html>

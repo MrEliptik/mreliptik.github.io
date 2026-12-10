@@ -3,358 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>My Courses | MrEliptik</title>
-
-    <style>
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      body {
-        font-family:
-          Inter,
-          system-ui,
-          -apple-system,
-          sans-serif;
-        background: #101116;
-        color: #f4f4f6;
-        line-height: 1.6;
-        min-height: 100vh;
-        padding: 60px 24px;
-      }
-
-      .course-nav {
-        display: flex;
-        justify-content: flex-end;
-        align-items: center;
-        margin-bottom: 32px;
-      }
-
-      .course-nav a {
-        color: #fa5c5c;
-        font-size: 0.9rem;
-        font-weight: 600;
-        text-decoration: none;
-        transition: color 0.2s ease;
-      }
-
-      .course-nav a:hover {
-        color: #ff8585;
-      }
-
-      .container {
-        max-width: 1200px;
-        margin: 0 auto;
-      }
-
-      .brand {
-        font-size: 0.9rem;
-        color: #999ba8;
-        font-weight: 600;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        margin-bottom: 50px;
-      }
-
-      .page-header {
-        margin-bottom: 45px;
-      }
-
-      h1 {
-        font-size: clamp(2.5rem, 6vw, 3.8rem);
-        line-height: 1.1;
-        letter-spacing: -0.04em;
-        margin-bottom: 16px;
-      }
-
-      .subtitle {
-        font-size: 1.1rem;
-        color: #b4b5c0;
-        max-width: 600px;
-      }
-
-      /* COURSE GRID */
-
-      .course-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 24px;
-        align-items: stretch;
-      }
-
-      .course-card {
-        background: #1c1e27;
-        border: 1px solid #30323e;
-        border-radius: 16px;
-        overflow: hidden;
-        display: flex;
-        flex-direction: column;
-        transition:
-          transform 0.2s,
-          border-color 0.2s;
-      }
-
-      .course-card:hover {
-        transform: translateY(-4px);
-        border-color: #55576a;
-      }
-
-      /* CLICKABLE COURSE CONTENT */
-
-      .course-link {
-        display: block;
-        color: inherit;
-        text-decoration: none;
-      }
-
-      .course-link:hover,
-      .course-link:focus {
-        text-decoration: none;
-      }
-
-      .course-link:hover .course-title {
-        color: #a9a0d8;
-      }
-
-      .course-image {
-        width: 100%;
-        aspect-ratio: 16 / 9;
-        background: #292b37;
-        overflow: hidden;
-      }
-
-      .course-image img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      .course-info {
-        padding: 24px 24px 0;
-      }
-
-      .course-title {
-        font-size: 1.4rem;
-        line-height: 1.25;
-        letter-spacing: -0.02em;
-        margin-bottom: 12px;
-        transition: color 0.2s;
-      }
-
-      .course-description {
-        color: #b4b5c0;
-        font-size: 0.95rem;
-        margin-bottom: 12px;
-      }
-
-      .view-course {
-        display: inline-block;
-        color: #a9a0d8;
-        font-size: 0.9rem;
-        font-weight: 600;
-        margin-bottom: 20px;
-        transition: color 0.2s;
-      }
-
-      .course-link:hover .view-course {
-        color: #c9bfff;
-      }
-
-      /* COURSE DETAILS */
-
-      .course-content {
-        padding: 0 24px 24px;
-        display: flex;
-        flex-direction: column;
-        flex: 1;
-      }
-
-      .features {
-        list-style: none;
-        margin-bottom: 28px;
-        font-size: 0.9rem;
-      }
-
-      .features li {
-        padding: 5px 0;
-        color: #dedee5;
-      }
-
-      .features li::before {
-        content: "✓";
-        color: #a78bfa;
-        font-weight: bold;
-        margin-right: 9px;
-      }
-
-      /* COMING SOON AREA */
-
-      .course-coming-soon {
-        display: inline-block;
-        padding: 10px 16px;
-        color: #a5a6b0;
-        font-size: 1rem;
-        font-weight: 600;
-        letter-spacing: 0.04em;
-        text-transform: uppercase;
-      }
-
-      .notify-button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 12px 18px;
-        background: #5279d9;
-        color: #ffffff;
-        text-decoration: none;
-        border-radius: 6px;
-        font-weight: 600;
-        font-size: 0.95rem;
-        transition: background 0.2s ease;
-      }
-
-      .notify-button:hover {
-        background: #4268c5;
-        text-decoration: none;
-      }
-
-      /* PURCHASE AREA */
-
-      .purchase-area {
-        margin-top: auto;
-      }
-
-      .price {
-        font-size: 1.9rem;
-        font-weight: 750;
-        letter-spacing: -0.04em;
-        margin-bottom: 14px;
-      }
-
-      .primary-button {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 9px;
-        background: #fa5c5c;
-        color: white;
-        text-decoration: none;
-        text-align: center;
-        padding: 13px 18px;
-        border-radius: 9px;
-        font-size: 1rem;
-        font-weight: 700;
-        transition: background 0.2s;
-      }
-
-      .primary-button:hover {
-        background: #ff7474;
-      }
-
-      .primary-button img {
-        width: 20px;
-        height: 20px;
-        object-fit: contain;
-      }
-
-      .purchase-note {
-        color: #9294a1;
-        font-size: 0.8rem;
-        text-align: center;
-        margin-top: 9px;
-      }
-
-      /* ALTERNATIVE STORES */
-
-      .alternatives {
-        text-align: center;
-        margin-top: 20px;
-        color: #9294a1;
-        font-size: 0.85rem;
-      }
-
-      .store-links {
-        display: flex;
-        justify-content: center;
-        gap: 16px;
-        flex-wrap: wrap;
-        margin-top: 7px;
-      }
-
-      .store-links a {
-        display: inline-flex;
-        align-items: center;
-        gap: 7px;
-        color: #c4c5ce;
-        text-decoration: none;
-        font-weight: 600;
-        transition: color 0.2s;
-      }
-
-      .store-links a:hover {
-        color: white;
-      }
-
-      .store-links img {
-        width: 17px;
-        height: 17px;
-        object-fit: contain;
-        opacity: 0.85;
-      }
-
-      /* FOOTER */
-
-      footer {
-        text-align: center;
-        margin-top: 70px;
-        color: #666875;
-        font-size: 0.85rem;
-      }
-
-      /* RESPONSIVE */
-
-      @media (max-width: 950px) {
-        .course-grid {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-      }
-
-      @media (max-width: 620px) {
-        body {
-          padding: 35px 18px;
-        }
-
-        .brand {
-          margin-bottom: 35px;
-        }
-
-        .course-grid {
-          grid-template-columns: 1fr;
-          gap: 20px;
-        }
-
-        .course-info {
-          padding: 22px 22px 0;
-        }
-
-        .course-content {
-          padding: 0 22px 22px;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
     <main class="container">
-      <nav class="course-nav">
-        <a href="/" class="website-link">MrEliptik ↗</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html" class="site-logo">MrEliptik</a>
+        <ul class="nav-links">
+          <li><a href="courses.html" aria-current="page">Courses</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
       </nav>
-
-      <!--<div class="brand">MrEliptik</div> -->
 
       <header class="page-header">
         <h1>My Courses</h1>
@@ -369,7 +31,7 @@
           <a href="courses/godot-ui.html" class="course-link">
             <div class="course-image">
               <img
-                src="https://placehold.co/1200x675/22242e/ffffff?text=Godot+tween"
+                src="images/tween_course_720.jpg"
                 alt="Godot tween preview"
               />
             </div>
@@ -382,7 +44,7 @@
                 smooth and engaging animations for your games.
               </p>
 
-              <span class="view-course"> View course → </span>
+              <span class="view-course">View course →</span>
             </div>
           </a>
 
@@ -391,13 +53,13 @@
               <li>Complete guide to Godot's tweens</li>
               <li>Best practices, tips and tricks</li>
               <li>Exercises so you can learn by doing</li>
-              <li>Project files & code included</li>
+              <li>Project files &amp; code included</li>
             </ul>
 
             <div class="course-coming-soon">Coming Soon 👀</div>
 
             <!--
-            <a href="NOTIF_URL" class="notify-button">
+            <a href="NOTIF_URL" class="btn btn-kofi">
               Get notified
             </a>
             -->
@@ -414,7 +76,7 @@
               >
                 Buy on
                 <img
-                  src="https://cdn.simpleicons.org/itchdotio/ffffff"
+                  src="https://cdn.simpleicons.org/itchdotio/15131a"
                   alt=""
                 />
                 Itch.io
@@ -464,7 +126,7 @@
           <a href="courses/godot-ui.html" class="course-link">
             <div class="course-image">
               <img
-                src="https://placehold.co/1200x675/22242e/ffffff?text=Steam+page+checklist"
+                src="images/steam_checklist_course_720.png"
                 alt="Steam page checklist preview"
               />
             </div>
@@ -477,7 +139,7 @@
                 and trailer for your game.
               </p>
 
-              <span class="view-course"> View course → </span>
+              <span class="view-course">View course →</span>
             </div>
           </a>
 
@@ -492,7 +154,7 @@
             <div class="course-coming-soon">Coming Soon 👀</div>
 
             <!--
-            <a href="NOTIF_URL" class="notify-button">
+            <a href="NOTIF_URL" class="btn btn-kofi">
               Get notified
             </a>
             -->
@@ -509,7 +171,7 @@
               >
                 Buy on
                 <img
-                  src="https://cdn.simpleicons.org/itchdotio/ffffff"
+                  src="https://cdn.simpleicons.org/itchdotio/15131a"
                   alt=""
                 />
                 Itch.io
@@ -559,7 +221,7 @@
           <a href="courses/godot-ui.html" class="course-link">
             <div class="course-image">
               <img
-                src="courses/images/ui_course_720.jpg"
+                src="images/ui_course_720.jpg"
                 alt="Godot UI course preview"
               />
             </div>
@@ -572,7 +234,7 @@
                 interfaces for your Godot games.
               </p>
 
-              <span class="view-course"> View course → </span>
+              <span class="view-course">View course →</span>
             </div>
           </a>
 
@@ -581,13 +243,13 @@
               <li>How to design and implement UI</li>
               <li>Practical lessons and examples</li>
               <li>Reusable UI techniques</li>
-              <li>Project files & code included</li>
+              <li>Project files &amp; code included</li>
             </ul>
 
             <div class="course-coming-soon">Coming Soon 👀</div>
 
             <!--
-            <a href="NOTIF_URL" class="notify-button">
+            <a href="NOTIF_URL" class="btn btn-kofi">
               Get notified
             </a>
             -->
@@ -604,7 +266,7 @@
               >
                 Buy on
                 <img
-                  src="https://cdn.simpleicons.org/itchdotio/ffffff"
+                  src="https://cdn.simpleicons.org/itchdotio/15131a"
                   alt=""
                 />
                 Itch.io
@@ -654,7 +316,7 @@
           <a href="courses/godot-juice.html" class="course-link">
             <div class="course-image">
               <img
-                src="courses/images/juice_course_720.jpg"
+                src="images/juice_course_720.jpg"
                 alt="Godot Juice course preview"
               />
             </div>
@@ -669,7 +331,7 @@
                 breakout clone as a base game.
               </p>
 
-              <span class="view-course"> View course → </span>
+              <span class="view-course">View course →</span>
             </div>
           </a>
 
@@ -678,7 +340,7 @@
               <li>Learn with a real practical Godot game</li>
               <li>Theory and practice</li>
               <li>Animations, tween, particles and more</li>
-              <li>Project files & code included</li>
+              <li>Project files &amp; code included</li>
             </ul>
 
             <div class="purchase-area">
@@ -691,7 +353,7 @@
                 rel="noopener noreferrer"
               >
                 Buy on
-                <img src="https://cdn.simpleicons.org/udemy/ffffff" alt="" />
+                <img src="https://cdn.simpleicons.org/udemy/15131a" alt="" />
                 Udemy
               </a>
 

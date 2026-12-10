@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- EDIT: title + description -->
+    <title>Course title | MrEliptik</title>
+    <meta name="description" content="One sentence describing the course." />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+
+  <body>
+    <main class="container">
+      <nav class="site-nav" aria-label="Main">
+        <a href="../index.html" class="site-logo">MrEliptik</a>
+        <ul class="nav-links">
+          <li><a href="../courses.html" aria-current="page">Courses</a></li>
+          <li><a href="../games.html">Games</a></li>
+          <li><a href="../about.html">About</a></li>
+        </ul>
+      </nav>
+
+      <a class="back-link" href="../courses.html">← All courses</a>
+
+      <!-- EDIT: title, pitch and tags -->
+      <header class="page-header">
+        <h1>Course title</h1>
+        <p class="subtitle">
+          One or two sentences that sell the course: who it's for and what they
+          will be able to do afterwards.
+        </p>
+        <ul class="tags">
+          <li>Godot 4</li>
+          <li>Beginner friendly</li>
+          <li>3 hours of video</li>
+        </ul>
+      </header>
+
+      <div class="course-layout">
+        <!-- BUY CARD (sticky on desktop, shown first on mobile) -->
+        <aside class="buy-card">
+          <div class="price">€XX</div>
+
+          <a
+            class="primary-button"
+            href="BUY_URL"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Buy on
+            <img src="https://cdn.simpleicons.org/udemy/15131a" alt="" />
+            Udemy
+          </a>
+
+          <p class="purchase-note">Instant access · One-time purchase</p>
+
+          <!--
+          COMING SOON VERSION: delete the price, button and note above, and use:
+
+          <div class="course-coming-soon">Coming Soon 👀</div>
+          <a class="primary-button btn-kofi" href="NOTIF_URL">Get notified</a>
+          -->
+
+          <h2 class="buy-card-title">This course includes</h2>
+          <ul class="features">
+            <li>Hours of video lessons</li>
+            <li>Project files &amp; code</li>
+            <li>Lifetime access</li>
+            <li>Exercises to practice</li>
+          </ul>
+
+          <div class="alternatives">
+            <p>Also available on</p>
+
+            <nav class="store-links" aria-label="Other stores">
+              <a href="ITCH_URL" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/itchdotio" alt="" />
+                Itch.io
+              </a>
+              <a href="GUMROAD_URL" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/gumroad" alt="" />
+                Gumroad
+              </a>
+              <a href="KOFI_URL" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/kofi" alt="" />
+                Ko-fi
+              </a>
+              <a href="PATREON_URL" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn.simpleicons.org/patreon" alt="" />
+                Patreon
+              </a>
+            </nav>
+          </div>
+        </aside>
+
+        <div class="course-main">
+          <!-- PREVIEW: image, or swap for a YouTube embed (see comment) -->
+           
+          <div class="course-preview">
+            <!--
+            <img
+              src="https://placehold.co/1200x675/ffc900/15131a?text=Course+preview"
+              alt="Course preview"
+            />
+             -->
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/-XorBNPiHC0"
+              title="Course trailer"
+              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+           
+          </div>
+
+          <section class="course-section">
+            <h2 class="section-title">What you'll learn</h2>
+            <ul class="features learn-list">
+              <li>First thing students will be able to do</li>
+              <li>Second thing students will be able to do</li>
+              <li>Third thing students will be able to do</li>
+              <li>Fourth thing students will be able to do</li>
+              <li>Fifth thing students will be able to do</li>
+              <li>Sixth thing students will be able to do</li>
+            </ul>
+          </section>
+
+          <section class="course-section">
+            <h2 class="section-title">Course content</h2>
+            <div class="accordion">
+              <details open>
+                <summary>
+                  <span>1. Introduction</span>
+                  <span class="accordion-meta">3 lessons · 12 min</span>
+                </summary>
+                <div class="accordion-body">
+                  <ul class="lesson-list">
+                    <li><span>Welcome</span><span>2:30</span></li>
+                    <li><span>Project overview</span><span>5:10</span></li>
+                    <li><span>Setting up the project</span><span>4:20</span></li>
+                  </ul>
+                </div>
+              </details>
+
+              <details>
+                <summary>
+                  <span>2. Section title</span>
+                  <span class="accordion-meta">4 lessons · 25 min</span>
+                </summary>
+                <div class="accordion-body">
+                  <ul class="lesson-list">
+                    <li><span>Lesson title</span><span>6:00</span></li>
+                    <li><span>Lesson title</span><span>7:15</span></li>
+                    <li><span>Lesson title</span><span>5:40</span></li>
+                    <li><span>Lesson title</span><span>6:05</span></li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </section>
+
+          <section class="course-section">
+            <h2 class="section-title">Requirements</h2>
+            <ul class="plain-list">
+              <li>Basic knowledge of Godot (nodes, scenes, scripts)</li>
+              <li>Godot 4.x installed</li>
+            </ul>
+          </section>
+
+          <section class="course-section">
+            <h2 class="section-title">Your instructor</h2>
+            <div class="instructor">
+              <img
+                src="../images/avatar_me_transparent.webp"
+                alt="MrEliptik avatar"
+              />
+              <div>
+                <h3>MrEliptik</h3>
+                <p>
+                  Indie game developer and teacher. Short bio about your
+                  experience with Godot and teaching.
+                </p>
+                <a class="text-link" href="../about.html">More about me →</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="course-section">
+            <h2 class="section-title">Questions</h2>
+            <div class="accordion">
+              <details>
+                <summary><span>Which Godot version do I need?</span></summary>
+                <div class="accordion-body">Answer goes here.</div>
+              </details>
+              <details>
+                <summary><span>Do I get the project files?</span></summary>
+                <div class="accordion-body">Answer goes here.</div>
+              </details>
+              <details>
+                <summary><span>Can I get a refund?</span></summary>
+                <div class="accordion-body">Answer goes here.</div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer>© 2026 MrEliptik</footer>
+    </main>
+  </body>
+</html>
